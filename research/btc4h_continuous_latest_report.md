@@ -1,8 +1,8 @@
 # گزارش وضعیت واقعی BTC/USD
 
-Run ID: 46776488485؛ UTC: 2026-12-02T00:10:28.039926+00:00
+Run ID: 46776788923؛ UTC: 2026-12-02T00:12:30.203652+00:00
 
-اعتبار heartbeat تا UTC: 2026-12-02T04:40:28.039926+00:00
+اعتبار heartbeat تا UTC: 2026-12-02T04:42:30.203652+00:00
 
 ## آزمایش رسمی منجمد — بدون تغییر
 
@@ -39,7 +39,7 @@ issue: {
   "newly_issued": 0,
   "newly_scored": 0,
   "note": "Never backfill missed origins; GitHub schedule delivery is not guaranteed.",
-  "observed_run_at_utc": "2026-12-02T00:10:26.871608Z",
+  "observed_run_at_utc": "2026-12-02T00:12:28.776111Z",
   "origin_utc": "2026-12-02T00:00:00Z",
   "overdue_targets_unavailable_in_api_window": 0,
   "phase": "issue",
@@ -55,7 +55,7 @@ score: {
   "newly_issued": 0,
   "newly_scored": 0,
   "note": "Never backfill missed origins; GitHub schedule delivery is not guaranteed.",
-  "observed_run_at_utc": "2026-12-02T00:10:27.431034Z",
+  "observed_run_at_utc": "2026-12-02T00:12:29.438718Z",
   "origin_utc": "2026-12-02T00:00:00Z",
   "overdue_targets_unavailable_in_api_window": 0,
   "phase": "score",
