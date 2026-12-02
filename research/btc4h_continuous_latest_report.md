@@ -1,8 +1,8 @@
 # گزارش وضعیت واقعی BTC/USD
 
-Run ID: 46777986491؛ UTC: 2026-12-02T00:20:37.184026+00:00
+Run ID: 46807659012؛ UTC: 2026-12-02T04:10:04.576753+00:00
 
-اعتبار heartbeat تا UTC: 2026-12-02T04:50:37.184026+00:00
+اعتبار heartbeat تا UTC: 2026-12-02T08:40:04.576753+00:00
 
 ## آزمایش رسمی منجمد — بدون تغییر
 
@@ -18,9 +18,9 @@ Run ID: 46777986491؛ UTC: 2026-12-02T00:20:37.184026+00:00
 
 ## مسیر rolling — مستقل از آزمایش رسمی
 
-نوبت موعدرسیده: 118؛ انتشار تأییدشده: 96؛ چهارساعت معتبر: 93؛ ازدست‌رفته: 25
+نوبت موعدرسیده: 118؛ انتشار تأییدشده: 97؛ چهارساعت معتبر: 94؛ ازدست‌رفته: 25
 
-آخرین صدور UTC: 2026-12-02T00:10:00.011969Z؛ افق واقعی: 245.00 دقیقه.
+آخرین صدور UTC: 2026-12-02T04:10:00.014136Z؛ افق واقعی: 245.00 دقیقه.
 
 نوع: چهارساعته
 
@@ -34,20 +34,34 @@ score_pending: نتیجه معتبر ثبت نشده؛ نتیجه حدس زده 
 
 GitHub cron تضمین زمان ندارد؛ missed_due_to_late_dispatch موفقیت صدور نیست.
 
-issue: اجرا نشده یا issue_failed
+issue: {
+  "early_prefetch_started": true,
+  "newly_issued": 1,
+  "newly_scored": 0,
+  "note": "Never backfill missed origins; GitHub schedule delivery is not guaranteed.",
+  "observed_run_at_utc": "2026-12-02T04:08:27.291358Z",
+  "origin_utc": "2026-12-02T04:00:00Z",
+  "overdue_targets_unavailable_in_api_window": 0,
+  "phase": "issue",
+  "real_forward_issue_proof_independent": false,
+  "research_status": "issued",
+  "total_issued": 97,
+  "total_scored": 0
+}
+
 
 score: {
   "early_prefetch_started": false,
   "newly_issued": 0,
-  "newly_scored": 1,
+  "newly_scored": 0,
   "note": "Never backfill missed origins; GitHub schedule delivery is not guaranteed.",
-  "observed_run_at_utc": "2026-12-02T00:20:34.201078Z",
-  "origin_utc": "2026-12-02T00:00:00Z",
+  "observed_run_at_utc": "2026-12-02T04:10:03.955058Z",
+  "origin_utc": "2026-12-02T04:00:00Z",
   "overdue_targets_unavailable_in_api_window": 0,
   "phase": "score",
   "real_forward_issue_proof_independent": false,
-  "research_status": "score_matured",
-  "total_issued": 96,
+  "research_status": "score_pending",
+  "total_issued": 97,
   "total_scored": 95
 }
 
