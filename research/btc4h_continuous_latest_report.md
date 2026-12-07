@@ -1,12 +1,12 @@
 # گزارش وضعیت واقعی BTC/USD
 
-Run ID: 47817960373؛ UTC: 2026-12-07T12:14:22.777916+00:00
+Run ID: 47819014249؛ UTC: 2026-12-07T12:20:30.780387+00:00
 
-اعتبار heartbeat تا UTC: 2026-12-07T16:44:22.777916+00:00
+اعتبار heartbeat تا UTC: 2026-12-07T16:50:30.780387+00:00
 
 ## آزمایش رسمی منجمد — بدون تغییر
 
-نوبت موعدرسیده: 169؛ انتشار تأییدشده: 4؛ چهارساعت معتبر: 4؛ ازدست‌رفته: 165
+نوبت موعدرسیده: 170؛ انتشار تأییدشده: 4؛ چهارساعت معتبر: 4؛ ازدست‌رفته: 166
 
 آخرین صدور UTC: 2026-11-22T00:10:00.010233Z؛ افق واقعی: 245.00 دقیقه.
 
@@ -18,7 +18,7 @@ Run ID: 47817960373؛ UTC: 2026-12-07T12:14:22.777916+00:00
 
 ## مسیر rolling — مستقل از آزمایش رسمی
 
-نوبت موعدرسیده: 150؛ انتشار تأییدشده: 129؛ چهارساعت معتبر: 126؛ ازدست‌رفته: 25
+نوبت موعدرسیده: 151؛ انتشار تأییدشده: 129؛ چهارساعت معتبر: 126؛ ازدست‌رفته: 25
 
 آخرین صدور UTC: 2026-12-07T12:10:00.011816Z؛ افق واقعی: 245.00 دقیقه.
 
@@ -28,40 +28,26 @@ Run ID: 47817960373؛ UTC: 2026-12-07T12:14:22.777916+00:00
 
 score_pending: نتیجه معتبر ثبت نشده؛ نتیجه حدس زده نمی‌شود.
 
-آخرین نتیجه قبلی: origin=2026-12-07T04:00:00Z؛ افق=245.00 دقیقه؛ واقعی=48127.99 دلار؛ خطای لگاریتمی مدل=0.024723؛ Persistence=0.020080.
+آخرین نتیجه قبلی: origin=2026-12-07T08:00:00Z؛ افق=245.00 دقیقه؛ واقعی=47349.94 دلار؛ خطای لگاریتمی مدل=0.005927؛ Persistence=0.010449.
 
 نمونه کوچک است؛ برتری مدل اثبات نشده. رسید Git گواه زمانی مستقل نیست.
 
 GitHub cron تضمین زمان ندارد؛ missed_due_to_late_dispatch موفقیت صدور نیست.
 
-issue: {
-  "early_prefetch_started": false,
-  "newly_issued": 0,
-  "newly_scored": 0,
-  "note": "Never backfill missed origins; GitHub schedule delivery is not guaranteed.",
-  "observed_run_at_utc": "2026-12-07T12:14:21.574322Z",
-  "origin_utc": "2026-12-07T12:00:00Z",
-  "overdue_targets_unavailable_in_api_window": 0,
-  "phase": "issue",
-  "real_forward_issue_proof_independent": false,
-  "research_status": "already_issued",
-  "total_issued": 129,
-  "total_scored": 0
-}
-
+issue: اجرا نشده یا issue_failed
 
 score: {
   "early_prefetch_started": false,
   "newly_issued": 0,
-  "newly_scored": 0,
+  "newly_scored": 1,
   "note": "Never backfill missed origins; GitHub schedule delivery is not guaranteed.",
-  "observed_run_at_utc": "2026-12-07T12:14:22.085285Z",
+  "observed_run_at_utc": "2026-12-07T12:20:28.124209Z",
   "origin_utc": "2026-12-07T12:00:00Z",
   "overdue_targets_unavailable_in_api_window": 0,
   "phase": "score",
   "real_forward_issue_proof_independent": false,
-  "research_status": "score_pending",
+  "research_status": "score_matured",
   "total_issued": 129,
-  "total_scored": 127
+  "total_scored": 128
 }
 
