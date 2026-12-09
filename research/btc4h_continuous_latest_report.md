@@ -1,8 +1,8 @@
 # گزارش وضعیت واقعی BTC/USD
 
-Run ID: 48345151999؛ UTC: 2026-12-09T16:10:05.495062+00:00
+Run ID: 48345569145؛ UTC: 2026-12-09T16:10:33.330308+00:00
 
-اعتبار heartbeat تا UTC: 2026-12-09T20:40:05.495062+00:00
+اعتبار heartbeat تا UTC: 2026-12-09T20:40:33.330308+00:00
 
 ## آزمایش رسمی منجمد — بدون تغییر
 
@@ -35,16 +35,16 @@ score_pending: نتیجه معتبر ثبت نشده؛ نتیجه حدس زده 
 GitHub cron تضمین زمان ندارد؛ missed_due_to_late_dispatch موفقیت صدور نیست.
 
 issue: {
-  "early_prefetch_started": true,
-  "newly_issued": 1,
+  "early_prefetch_started": false,
+  "newly_issued": 0,
   "newly_scored": 0,
   "note": "Never backfill missed origins; GitHub schedule delivery is not guaranteed.",
-  "observed_run_at_utc": "2026-12-09T16:08:39.380760Z",
+  "observed_run_at_utc": "2026-12-09T16:10:31.519048Z",
   "origin_utc": "2026-12-09T16:00:00Z",
   "overdue_targets_unavailable_in_api_window": 0,
   "phase": "issue",
   "real_forward_issue_proof_independent": false,
-  "research_status": "issued",
+  "research_status": "already_issued",
   "total_issued": 142,
   "total_scored": 0
 }
@@ -55,7 +55,7 @@ score: {
   "newly_issued": 0,
   "newly_scored": 0,
   "note": "Never backfill missed origins; GitHub schedule delivery is not guaranteed.",
-  "observed_run_at_utc": "2026-12-09T16:10:04.506029Z",
+  "observed_run_at_utc": "2026-12-09T16:10:32.372974Z",
   "origin_utc": "2026-12-09T16:00:00Z",
   "overdue_targets_unavailable_in_api_window": 0,
   "phase": "score",
