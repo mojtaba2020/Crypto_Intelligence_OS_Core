@@ -1,8 +1,8 @@
 # گزارش وضعیت واقعی BTC/USD
 
-Run ID: 48544500293؛ UTC: 2026-12-10T12:20:29.876871+00:00
+Run ID: 48588892299؛ UTC: 2026-12-10T16:10:05.279255+00:00
 
-اعتبار heartbeat تا UTC: 2026-12-10T16:50:29.876871+00:00
+اعتبار heartbeat تا UTC: 2026-12-10T20:40:05.279255+00:00
 
 ## آزمایش رسمی منجمد — بدون تغییر
 
@@ -18,9 +18,9 @@ Run ID: 48544500293؛ UTC: 2026-12-10T12:20:29.876871+00:00
 
 ## مسیر rolling — مستقل از آزمایش رسمی
 
-نوبت موعدرسیده: 169؛ انتشار تأییدشده: 147؛ چهارساعت معتبر: 144؛ ازدست‌رفته: 25
+نوبت موعدرسیده: 169؛ انتشار تأییدشده: 148؛ چهارساعت معتبر: 145؛ ازدست‌رفته: 25
 
-آخرین صدور UTC: 2026-12-10T12:10:00.013861Z؛ افق واقعی: 245.00 دقیقه.
+آخرین صدور UTC: 2026-12-10T16:10:00.018526Z؛ افق واقعی: 245.00 دقیقه.
 
 نوع: چهارساعته
 
@@ -34,20 +34,34 @@ score_pending: نتیجه معتبر ثبت نشده؛ نتیجه حدس زده 
 
 GitHub cron تضمین زمان ندارد؛ missed_due_to_late_dispatch موفقیت صدور نیست.
 
-issue: اجرا نشده یا issue_failed
+issue: {
+  "early_prefetch_started": true,
+  "newly_issued": 1,
+  "newly_scored": 0,
+  "note": "Never backfill missed origins; GitHub schedule delivery is not guaranteed.",
+  "observed_run_at_utc": "2026-12-10T16:08:27.543434Z",
+  "origin_utc": "2026-12-10T16:00:00Z",
+  "overdue_targets_unavailable_in_api_window": 0,
+  "phase": "issue",
+  "real_forward_issue_proof_independent": false,
+  "research_status": "issued",
+  "total_issued": 148,
+  "total_scored": 0
+}
+
 
 score: {
   "early_prefetch_started": false,
   "newly_issued": 0,
-  "newly_scored": 1,
+  "newly_scored": 0,
   "note": "Never backfill missed origins; GitHub schedule delivery is not guaranteed.",
-  "observed_run_at_utc": "2026-12-10T12:20:27.687050Z",
-  "origin_utc": "2026-12-10T12:00:00Z",
+  "observed_run_at_utc": "2026-12-10T16:10:04.523836Z",
+  "origin_utc": "2026-12-10T16:00:00Z",
   "overdue_targets_unavailable_in_api_window": 0,
   "phase": "score",
   "real_forward_issue_proof_independent": false,
-  "research_status": "score_matured",
-  "total_issued": 147,
+  "research_status": "score_pending",
+  "total_issued": 148,
   "total_scored": 146
 }
 
