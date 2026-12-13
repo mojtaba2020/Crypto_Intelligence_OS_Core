@@ -1,8 +1,8 @@
 # گزارش وضعیت واقعی BTC/USD
 
-Run ID: 49044516060؛ UTC: 2026-12-13T00:14:25.079280+00:00
+Run ID: 49045070115؛ UTC: 2026-12-13T00:20:26.762359+00:00
 
-اعتبار heartbeat تا UTC: 2026-12-13T04:44:25.079280+00:00
+اعتبار heartbeat تا UTC: 2026-12-13T04:50:26.762359+00:00
 
 ## آزمایش رسمی منجمد — بدون تغییر
 
@@ -18,7 +18,7 @@ Run ID: 49044516060؛ UTC: 2026-12-13T00:14:25.079280+00:00
 
 ## مسیر rolling — مستقل از آزمایش رسمی
 
-نوبت موعدرسیده: 183؛ انتشار تأییدشده: 162؛ چهارساعت معتبر: 159؛ ازدست‌رفته: 25
+نوبت موعدرسیده: 184؛ انتشار تأییدشده: 162؛ چهارساعت معتبر: 159؛ ازدست‌رفته: 25
 
 آخرین صدور UTC: 2026-12-13T00:10:00.018412Z؛ افق واقعی: 245.00 دقیقه.
 
@@ -28,40 +28,26 @@ Run ID: 49044516060؛ UTC: 2026-12-13T00:14:25.079280+00:00
 
 score_pending: نتیجه معتبر ثبت نشده؛ نتیجه حدس زده نمی‌شود.
 
-آخرین نتیجه قبلی: origin=2026-12-12T16:00:00Z؛ افق=245.00 دقیقه؛ واقعی=47762.89 دلار؛ خطای لگاریتمی مدل=0.003000؛ Persistence=0.006715.
+آخرین نتیجه قبلی: origin=2026-12-12T20:00:00Z؛ افق=245.00 دقیقه؛ واقعی=47632.20 دلار؛ خطای لگاریتمی مدل=0.000909؛ Persistence=0.002618.
 
 نمونه کوچک است؛ برتری مدل اثبات نشده. رسید Git گواه زمانی مستقل نیست.
 
 GitHub cron تضمین زمان ندارد؛ missed_due_to_late_dispatch موفقیت صدور نیست.
 
-issue: {
-  "early_prefetch_started": false,
-  "newly_issued": 0,
-  "newly_scored": 0,
-  "note": "Never backfill missed origins; GitHub schedule delivery is not guaranteed.",
-  "observed_run_at_utc": "2026-12-13T00:14:24.012344Z",
-  "origin_utc": "2026-12-13T00:00:00Z",
-  "overdue_targets_unavailable_in_api_window": 0,
-  "phase": "issue",
-  "real_forward_issue_proof_independent": false,
-  "research_status": "already_issued",
-  "total_issued": 162,
-  "total_scored": 0
-}
-
+issue: اجرا نشده یا issue_failed
 
 score: {
   "early_prefetch_started": false,
   "newly_issued": 0,
-  "newly_scored": 0,
+  "newly_scored": 1,
   "note": "Never backfill missed origins; GitHub schedule delivery is not guaranteed.",
-  "observed_run_at_utc": "2026-12-13T00:14:24.503482Z",
+  "observed_run_at_utc": "2026-12-13T00:20:24.565380Z",
   "origin_utc": "2026-12-13T00:00:00Z",
   "overdue_targets_unavailable_in_api_window": 0,
   "phase": "score",
   "real_forward_issue_proof_independent": false,
-  "research_status": "score_pending",
+  "research_status": "score_matured",
   "total_issued": 162,
-  "total_scored": 160
+  "total_scored": 161
 }
 
